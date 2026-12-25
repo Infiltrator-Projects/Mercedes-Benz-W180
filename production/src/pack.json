@@ -1,0 +1,363 @@
+{
+  "id": "900000180",
+  "repo": "Mercedes-Benz-W180",
+  "pack": "W180",
+  "series": 180,
+  "brand": "MB",
+  "mark": "W180",
+  "title": "Mercedes-Benz W180 — 220 & 220 S",
+  "note": "Mercedes-Benz W180 — 220 & 220 S covers 5 configurations with in-game availability spanning 1954–1959. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W180 — 220 & 220 S covers 5 configurations with in-game availability spanning 1954–1959. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 6,
+  "vehicles": {
+    "w180_220": {
+      "name": "Mercedes-Benz 220 (W180)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 (W180)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.30900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.30900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.28000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.28000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.30000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.30000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.29000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.29000",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.35200",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 150",
+        "$MOVEMENT_POWER_KW 63",
+        "$MOVEMENT_EMPTY_WEIGHT 1.300",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1954 1956",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 150,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        30.0,
+        63.0,
+        105.0,
+        150.0
+      ],
+      "source": {
+        "main": "1696134cdce654c77638408d",
+        "lod1": "5f175c03cf5edbfe810060cd"
+      }
+    },
+    "w180_220s": {
+      "name": "Mercedes-Benz 220 S (W180)",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 S (W180)\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.30900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.30900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.28000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.28000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.30000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.30000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.29000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.29000",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.35200",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 78",
+        "$MOVEMENT_EMPTY_WEIGHT 1.350",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1957 1959",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 160,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        32.0,
+        67.2,
+        112.0,
+        160.0
+      ],
+      "source": {
+        "main": "1696134cdce654c77638408d",
+        "lod1": "5f175c03cf5edbfe810060cd"
+      }
+    },
+    "w180_220s_coupe": {
+      "name": "Mercedes-Benz 220 S (W180) - Coupé",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 S (W180) - Coupé\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.28900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.28900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.26000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.26000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.27000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.27000",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33200",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 78",
+        "$MOVEMENT_EMPTY_WEIGHT 1.410",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1957 1959",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 160,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        32.0,
+        67.2,
+        112.0,
+        160.0
+      ],
+      "source": {
+        "main": "ae0e7f3e08ff09eecb5c8b06",
+        "lod1": "b7112f4376195efc8e71aad4"
+      }
+    },
+    "w180_220s_estate": {
+      "name": "Mercedes-Benz 220 S (W180) - Estate",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 S (W180) - Estate\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.30900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.30900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.28000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.28000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.30000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.30000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.29000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.29000",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.35200",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 140",
+        "$MOVEMENT_POWER_KW 78",
+        "$MOVEMENT_EMPTY_WEIGHT 1.450",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1957 1959",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 140,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        28.0,
+        58.8,
+        98.0,
+        140.0
+      ],
+      "source": {
+        "main": "0b1d5b0e912eb54df0c73754",
+        "lod1": "0255161a12bd3b0a80538cb6"
+      }
+    },
+    "w180_220s_cabriolet": {
+      "name": "Mercedes-Benz 220 S (W180) - Cabriolet",
+      "script": [
+        "$NAME_STR \"Mercedes-Benz 220 S (W180) - Cabriolet\"",
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.65200 0.72900 2.28900",
+        "$LIGHT_FORWARD -0.65200 0.72900 2.28900",
+        "$LIGHT_BLINKER 0.72204 0.74800 2.26000",
+        "$LIGHT_BLINKER -0.72204 0.74800 2.26000",
+        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28000",
+        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28000",
+        "$LIGHT_BLINKER 0.71700 0.61400 -2.27000",
+        "$LIGHT_BLINKER -0.71700 0.61400 -2.27000",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33200",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 78",
+        "$MOVEMENT_EMPTY_WEIGHT 1.470",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1957 1959",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 160,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        32.0,
+        67.2,
+        112.0,
+        160.0
+      ],
+      "source": {
+        "main": "205232ae967fb4266d921c21",
+        "lod1": "5c14ffea2c80a17821794aab"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "7": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "8": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "9": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "10": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "11": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    }
+  }
+}

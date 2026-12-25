@@ -1,0 +1,9 @@
+$SUBMATERIAL Enamel_900000180
+$TEXTURE_MTL 0 ../textures/finish_7.dds
+$TEXTURE_MTL 1 ../textures/surface.dds
+$TEXTURE_MTL 2 ../textures/relief.dds
+$DIFFUSECOLOR 0.97 0.97 0.97 1.0
+$SPECULARCOLOR 0.32 0.32 0.32 1.0
+$AMBIENTCOLOR 0.78 0.78 0.78 1.0
+$SPECULARPOWER 24.0
+$END
