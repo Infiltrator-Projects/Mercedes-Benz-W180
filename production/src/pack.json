@@ -22,15 +22,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.30900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.30900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.28000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.28000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.30000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.30000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.29000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.29000",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.35200",
+        "$LIGHT_FORWARD 0.65500 0.75500 2.30750",
+        "$LIGHT_FORWARD -0.65500 0.75500 2.30750",
+        "$LIGHT_BLINKER 0.65500 0.94410 2.11050",
+        "$LIGHT_BLINKER -0.65500 0.94410 2.11050",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.27250",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.27250",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.26550",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.26550",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.31250",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 150",
         "$MOVEMENT_POWER_KW 63",
@@ -59,8 +59,7 @@
         150.0
       ],
       "source": {
-        "main": "1696134cdce654c77638408d",
-        "lod1": "5f175c03cf5edbfe810060cd"
+        "section": "W180"
       }
     },
     "w180_220s": {
@@ -70,15 +69,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.30900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.30900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.28000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.28000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.30000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.30000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.29000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.29000",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.35200",
+        "$LIGHT_FORWARD 0.65500 0.75500 2.32500",
+        "$LIGHT_FORWARD -0.65500 0.75500 2.32500",
+        "$LIGHT_BLINKER 0.65500 0.94286 2.12800",
+        "$LIGHT_BLINKER -0.65500 0.94286 2.12800",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.29000",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.29000",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.28300",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.28300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.33000",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 160",
         "$MOVEMENT_POWER_KW 78",
@@ -107,8 +106,7 @@
         160.0
       ],
       "source": {
-        "main": "1696134cdce654c77638408d",
-        "lod1": "5f175c03cf5edbfe810060cd"
+        "section": "W180"
       }
     },
     "w180_220s_coupe": {
@@ -118,15 +116,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.28900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.28900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.26000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.26000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.27000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.27000",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33200",
+        "$LIGHT_FORWARD 0.65500 0.75500 2.30000",
+        "$LIGHT_FORWARD -0.65500 0.75500 2.30000",
+        "$LIGHT_BLINKER 0.65500 0.94321 2.10300",
+        "$LIGHT_BLINKER -0.65500 0.94321 2.10300",
+        "$LIGHT_BACKWARD 0.73100 0.62200 -2.26500",
+        "$LIGHT_BACKWARD -0.73100 0.62200 -2.26500",
+        "$LIGHT_BLINKER 0.73100 0.71700 -2.25800",
+        "$LIGHT_BLINKER -0.73100 0.71700 -2.25800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.30500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 160",
         "$MOVEMENT_POWER_KW 78",
@@ -155,8 +153,7 @@
         160.0
       ],
       "source": {
-        "main": "ae0e7f3e08ff09eecb5c8b06",
-        "lod1": "b7112f4376195efc8e71aad4"
+        "section": "coupe"
       }
     },
     "w180_220s_estate": {
@@ -166,15 +163,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.30900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.30900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.28000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.28000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.30000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.30000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.29000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.29000",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.35200",
+        "$LIGHT_FORWARD 0.65500 0.75500 2.32500",
+        "$LIGHT_FORWARD -0.65500 0.75500 2.32500",
+        "$LIGHT_BLINKER 0.65500 0.94286 2.12800",
+        "$LIGHT_BLINKER -0.65500 0.94286 2.12800",
+        "$LIGHT_BACKWARD 0.71400 0.61000 -2.29000",
+        "$LIGHT_BACKWARD -0.71400 0.61000 -2.29000",
+        "$LIGHT_BLINKER 0.71400 0.70500 -2.28300",
+        "$LIGHT_BLINKER -0.71400 0.70500 -2.28300",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.33000",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 140",
         "$MOVEMENT_POWER_KW 78",
@@ -203,8 +200,7 @@
         140.0
       ],
       "source": {
-        "main": "0b1d5b0e912eb54df0c73754",
-        "lod1": "0255161a12bd3b0a80538cb6"
+        "section": "W180"
       }
     },
     "w180_220s_cabriolet": {
@@ -214,15 +210,15 @@
         "$TYPE VEHICLETYPE_ROAD",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD 0.65200 0.72900 2.28900",
-        "$LIGHT_FORWARD -0.65200 0.72900 2.28900",
-        "$LIGHT_BLINKER 0.72204 0.74800 2.26000",
-        "$LIGHT_BLINKER -0.72204 0.74800 2.26000",
-        "$LIGHT_BACKWARD 0.61800 0.59200 -2.28000",
-        "$LIGHT_BACKWARD -0.61800 0.59200 -2.28000",
-        "$LIGHT_BLINKER 0.71700 0.61400 -2.27000",
-        "$LIGHT_BLINKER -0.71700 0.61400 -2.27000",
-        "$PARTICLE_MOVEMENT vehicle_medium 0.45500 0.22700 -2.33200",
+        "$LIGHT_FORWARD 0.65500 0.75500 2.30000",
+        "$LIGHT_FORWARD -0.65500 0.75500 2.30000",
+        "$LIGHT_BLINKER 0.65500 0.97213 2.10300",
+        "$LIGHT_BLINKER -0.65500 0.97213 2.10300",
+        "$LIGHT_BACKWARD 0.73100 0.62200 -2.26500",
+        "$LIGHT_BACKWARD -0.73100 0.62200 -2.26500",
+        "$LIGHT_BLINKER 0.73100 0.71700 -2.25800",
+        "$LIGHT_BLINKER -0.73100 0.71700 -2.25800",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43300 0.22000 -2.30500",
         "$COST_USD 1",
         "$MOVEMENT_SPEED 160",
         "$MOVEMENT_POWER_KW 78",
@@ -251,8 +247,7 @@
         160.0
       ],
       "source": {
-        "main": "205232ae967fb4266d921c21",
-        "lod1": "5c14ffea2c80a17821794aab"
+        "section": "cab"
       }
     }
   },
