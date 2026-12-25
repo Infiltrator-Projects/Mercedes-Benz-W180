@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W180 — 220 & 220 S](previewimage.png)
 
+## History
+
+In 1954 the **220 a** carried the Ponton shape into the six-cylinder Mercedes-Benz range. Alongside the compact 180 it looked familiar, but the proportions had changed. A longer nose accommodated the 2.2-litre straight-six, and a second stretch in the passenger compartment gave those in the back more legroom.
+
+Underneath, a new single-joint swing axle placed the rear suspension pivot lower in the car. This reduced changes in wheel angle as the suspension moved. The design became an important feature of Mercedes-Benz passenger cars over the following decade.
+
+In March 1956 the 220 S succeeded the 220 a. Twin carburettors brought the engine to 100 PS, later increased to 106 PS. A cabriolet and coupé joined the saloon during 1956. Their shorter wheelbase, lower beltline and long doors gave the rounded Ponton body a particularly elegant second life as a four-seat touring car.
+
 ## Installation
 
 1. [Download 900000180.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W180/raw/refs/heads/main/production/900000180.zip).
