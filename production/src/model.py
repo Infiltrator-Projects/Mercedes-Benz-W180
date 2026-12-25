@@ -5,12 +5,15 @@ from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
-from design import P, R, V
+from design import P, V
+from design import R as paint_atlas
 
 A = np.asarray
 pi = np.pi
 cuts = json.loads(Path(__file__).with_name("sections.json").read_text())
 series = int(P["series"])
+# Add mesh UV samples locally so rebuilding the paint never redraws these inset regions.
+R = paint_atlas.copy()
 R.update(
     paint=(16, 224, 199, 180),
     edge=(33, 434, 260, 75),
