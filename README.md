@@ -14,8 +14,8 @@ In March 1956 the 220 S succeeded the 220 a. Twin carburettors brought the engin
 
 ## Installation
 
-1. [Download 900000180.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W180/raw/refs/heads/main/production/900000180.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000180.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W180/raw/refs/heads/main/production/900000180.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000180/workshopconfig.ini`.
 
 ## Vehicles

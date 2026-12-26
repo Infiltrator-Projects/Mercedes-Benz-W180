@@ -884,9 +884,13 @@ class Body:
         return self.parts
 
 
-def construct(k, v, level):
+def base_shape(k, v, level):
     return Body(k, level == "lod1").build()
 
 
 def fittings_ini(k, v):
     return []
+
+def construct(k, v, level):
+    from refit import refit
+    return refit(k, level, base_shape(k, v, level))

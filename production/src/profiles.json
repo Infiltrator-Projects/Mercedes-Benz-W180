@@ -1,0 +1,41 @@
+{
+  "kind": "car",
+  "map": {
+    "w180_220": "x180",
+    "w180_220s": "x180",
+    "w180_220s_coupe": "x180",
+    "w180_220s_estate": "x180",
+    "w180_220s_cabriolet": "x180"
+  },
+  "profiles": {
+    "x180": {
+      "side": [
+        80,
+        72,
+        45,
+        69,
+        51,
+        51,
+        92,
+        48,
+        103,
+        37,
+        111,
+        35,
+        140,
+        35,
+        151,
+        37,
+        162,
+        48,
+        183,
+        52,
+        195,
+        68
+      ],
+      "references": [
+        "https://www.classicargarage.com/garages/imparts/cars-for-sale/mercedes-benz-220-s-w180-1958.8618"
+      ]
+    }
+  }
+}
